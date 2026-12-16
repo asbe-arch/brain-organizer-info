@@ -12,7 +12,7 @@
 <p class="sub">Brain Organizer (Android-App) · Stand: 16. Dezember 2026</p>
 
 <h2>1. Grundsatz</h2>
-<p>Brain Organizer ist eine private, nicht kommerzielle App. Sie hat keinen eigenen Server und kein Benutzerkonto. Alle Eingaben (Name, Geburtsdatum, Aufgaben, Kategorien, Zeitmessungen, Notizen) werden ausschließlich verschlüsselt auf dem Smartphone gespeichert. Es werden keine Daten an den Entwickler oder an Dritte übermittelt, keine Werbung angezeigt und keine Analyse- oder Tracking-Dienste verwendet.</p>
+<p>Brain Organizer ist eine private, nicht kommerzielle App. Sie hat keinen eigenen Server und kein Benutzerkonto. Alle Eingaben (Name, Geburtsdatum, Aufgaben, Bemerkungen, Kategorien, Zeitmessungen, Brain-Dump mit Notizen und Routinen) werden verschlüsselt auf dem Smartphone gespeichert. Es werden keine Daten an den Entwickler oder an Dritte übermittelt, keine Werbung angezeigt und keine Analyse- oder Tracking-Dienste verwendet.</p>
 
 <h2>2. Zugriff auf den Google Kalender (optional)</h2>
 <p>Nur wenn du die Verbindung in den Einstellungen aktivierst, greift die App direkt vom Smartphone auf die Google Calendar API zu. Optional lässt sich ein zweites Google-Konto verbinden; dafür gelten dieselben Berechtigungen. Angefragt werden:</p>
@@ -21,24 +21,26 @@
 <li><code>calendar.events</code> – Termine der Kalender lesen, die du in der App auswählst, damit Brain Organizer keine Aufgaben auf belegte Zeiten legt. Nur wenn du beim Planen ausdrücklich einen dieser Kalender als Ziel wählst, legt die App dort diesen einen Eintrag an und ändert oder löscht ihn später. Andere Termine werden nicht verändert.</li>
 <li><code>calendar.calendarlist.readonly</code> – die Liste deiner Kalender lesen, damit du auswählen kannst, welche berücksichtigt werden.</li>
 </ul>
-<p>Gelesene Termine werden nur für den aktuellen Planungszeitraum auf dem Gerät zwischengespeichert und beim nächsten Abgleich ersetzt. Sie werden nicht weitergegeben, nicht für Werbung genutzt und nicht zum Trainieren von KI-Modellen verwendet. Die Nutzung von Daten aus Google-APIs entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+<p>In Google eingetragen werden nur Titel, Datum, Uhrzeit, Dauer, Kategorie und Art eines Eintrags sowie die Vorbereitung als eigener Block (immer im Kalender „Brain Organizer“). Bemerkungen und Zeitmessungen bleiben auf dem Gerät.</p>
+<p>Die Anmeldung übernehmen die Google Play-Dienste des Geräts; Brain Organizer sieht und speichert kein Google-Passwort. Beim zweiten Konto zeigt Android die Kontoauswahl an – die App erfährt nur das Konto, das du auswählst. Auf dem Gerät gespeichert werden die E-Mail-Adressen der verbundenen Konten sowie Namen und Farben ihrer Kalender, damit du sie in der App auswählen und ein- oder ausblenden kannst.</p>
+<p>Gelesene Termine werden nur für den aktuellen Planungszeitraum (eine Woche zurück bis Ende des Folgemonats) auf dem Gerät zwischengespeichert und beim Abgleich aktualisiert. Sie werden nicht weitergegeben, nicht für Werbung genutzt und nicht zum Trainieren von KI-Modellen verwendet. Die Nutzung von Daten aus Google-APIs entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
 
 <h2>3. Spracheingabe</h2>
-<p>Für die Spracheingabe nutzt Brain Organizer den Sprachdienst, der auf dem Gerät eingerichtet ist (z. B. von Google oder Samsung), bevorzugt die Erkennung direkt auf dem Gerät. Je nach Gerät und Einstellung kann der Dienst die Sprache zur Erkennung an seinen Anbieter senden; dafür gelten dessen Datenschutzbestimmungen. Brain Organizer selbst nimmt nichts auf und speichert nur den erkannten Text. Die Mikrofon-Berechtigung wird abgefragt, wenn die Spracherkennung direkt in der App läuft, etwa beim durchgehenden Diktat im Brain-Dump. Ohne diese Freigabe nutzt die App den Sprach-Dialog des Geräts.</p>
+<p>Für die Spracheingabe nutzt Brain Organizer den Sprachdienst, der auf dem Gerät eingerichtet ist (z. B. von Google oder Samsung), oder den Sprach-Dialog von Google. Ob die Erkennung direkt auf dem Gerät oder online beim Anbieter läuft, entscheidet dieser Dienst; je nach Gerät und Einstellung kann er die Sprache zur Erkennung an seinen Anbieter senden; dafür gelten dessen Datenschutzbestimmungen. Brain Organizer selbst nimmt nichts auf und speichert nur den erkannten Text. Die Mikrofon-Berechtigung wird abgefragt, wenn die Spracherkennung direkt in der App läuft, etwa beim durchgehenden Diktat im Brain-Dump. Ohne diese Freigabe nutzt die App den Sprach-Dialog des Geräts.</p>
 
-<h2>4. Delegieren</h2>
-<p>Beim Delegieren speichert Brain Organizer den eingegebenen Namen nur auf dem Gerät. Eine Nachricht wird ausschließlich dann verschickt, wenn du sie selbst über eine App deiner Wahl (z. B. WhatsApp, SMS, E-Mail) teilst.</p>
+<h2>4. Delegieren und Teilen</h2>
+<p>Beim Delegieren speichert Brain Organizer den eingegebenen Namen nur auf dem Gerät. Eine Nachricht – beim Delegieren oder beim Teilen eines Brain-Dump-Eintrags – wird ausschließlich dann verschickt, wenn du sie selbst über eine App deiner Wahl (z. B. WhatsApp, SMS, E-Mail) teilst.</p>
 
 <h2>5. Gesundheitsbezogene Einträge</h2>
-<p>Aufgaben der Kategorie „Gesundheit“ erscheinen im Google Kalender nur neutral als „Termin“, ohne Details.</p>
+<p>Aufgaben der Kategorie „Gesundheit“ erscheinen im Google Kalender nur neutral als „Termin“ (die Vorbereitung als „Vorbereitung“), ohne Titel und Details – auch dann, wenn du sie in einen anderen Kalender einträgst.</p>
 
 <h2>6. Datensicherung</h2>
-<p>Ein Export ist nur manuell möglich. Die Sicherungsdatei wird mit einem von dir gewählten Passwort verschlüsselt (AES-256) und dort gespeichert, wo du es bestimmst. Die automatische Android-Cloud-Sicherung ist für Brain Organizer abgeschaltet.</p>
+<p>Sicherungen erstellst du von Hand oder lässt sie automatisch anlegen (z. B. wöchentlich). Jede Sicherungsdatei wird mit einem von dir gewählten Passwort verschlüsselt (AES-256) und nur dort gespeichert, wo du es bestimmst – bei der automatischen Sicherung in einem von dir gewählten Ordner, in dem die letzten fünf Sicherungen bleiben. Das Passwort für die automatische Sicherung liegt verschlüsselt im geschützten Schlüsselspeicher des Geräts (Android Keystore). Vor einer Wiederherstellung legt die App zusätzlich eine Sicherung des bisherigen Stands im eigenen App-Speicher an. Sicherungen enthalten auch die Einstellungen zur Google-Verbindung (z. B. E-Mail-Adressen und ausgewählte Kalender), aber keine Zugangsdaten. Die automatische Android-Cloud-Sicherung und die Übertragung auf ein neues Gerät sind für Brain Organizer abgeschaltet.</p>
 
 <h2>7. Löschen und Widerruf</h2>
 <ul>
-<li>Alle Daten werden durch Deinstallieren der App oder „Daten löschen“ in den Android-Einstellungen entfernt.</li>
-<li>Den Kalenderzugriff kannst du jederzeit in der App trennen oder unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Der Kalender „Brain Organizer“ und Einträge, die du in andere Kalender eingetragen hast, bleiben in deinem Google-Konto, bis du ihn selbst löschst.</li>
+<li>Alle Daten in der App werden durch „Alle Daten löschen“ in den Einstellungen der App, durch Deinstallieren oder durch „Daten löschen“ in den Android-Einstellungen entfernt. Sicherungsdateien, die du selbst gespeichert hast oder die automatisch in deinem Ordner liegen, bleiben bestehen, bis du sie löschst.</li>
+<li>Den Kalenderzugriff kannst du jederzeit in der App trennen oder unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Beim Trennen des zweiten Kontos entfernt die App – soweit das Konto erreichbar ist – ihre Einträge aus dessen Kalendern und führt sie im Kalender „Brain Organizer“ weiter. Der Kalender „Brain Organizer“ und Einträge, die du in andere Kalender eingetragen hast, bleiben ansonsten in deinem Google-Konto, bis du sie selbst löschst.</li>
 </ul>
 
 <h2>8. Kontakt</h2>
