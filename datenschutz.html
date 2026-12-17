@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p class="sub">Brain Organizer (Android-App) · Stand: 16. Dezember 2026</p>
+<p class="sub">Brain Organizer (Android-App) · Stand: 17. Dezember 2026</p>
 
 <h2>1. Grundsatz</h2>
 <p>Brain Organizer ist eine private, nicht kommerzielle App. Sie hat keinen eigenen Server und kein Benutzerkonto. Alle Eingaben (Name, Geburtsdatum, Aufgaben, Bemerkungen, Kategorien, Zeitmessungen, Brain-Dump mit Notizen und Routinen) werden verschlüsselt auf dem Smartphone gespeichert. Es werden keine Daten an den Entwickler oder an Dritte übermittelt, keine Werbung angezeigt und keine Analyse- oder Tracking-Dienste verwendet.</p>
@@ -18,8 +18,9 @@
 <p>Nur wenn du die Verbindung in den Einstellungen aktivierst, greift die App direkt vom Smartphone auf die Google Calendar API zu. Optional lässt sich ein zweites Google-Konto verbinden; dafür gelten dieselben Berechtigungen. Angefragt werden:</p>
 <ul>
 <li><code>calendar.app.created</code> – einen eigenen Kalender „Brain Organizer“ anlegen und darin die geplanten Aufgaben eintragen, ändern und löschen.</li>
-<li><code>calendar.events</code> – Termine der Kalender lesen, die du in der App auswählst, damit Brain Organizer keine Aufgaben auf belegte Zeiten legt. Nur wenn du beim Planen ausdrücklich einen dieser Kalender als Ziel wählst, legt die App dort diesen einen Eintrag an und ändert oder löscht ihn später. Andere Termine werden nicht verändert.</li>
+<li><code>calendar.events</code> – Termine der Kalender lesen, die du in der App auswählst, damit Brain Organizer keine Aufgaben auf belegte Zeiten legt. Nur wenn du beim Planen ausdrücklich einen dieser Kalender als Ziel wählst, legt die App dort diesen einen Eintrag an und ändert oder löscht ihn später. Andere Termine verändert die App nur, wenn du es selbst auslöst: Einen Google-Termin löscht sie nur, wenn du ihn in der Übersicht antippst und „Löschen“ wählst (bei Serien nur diesen einen Termin).</li>
 <li><code>calendar.calendarlist.readonly</code> – die Liste deiner Kalender lesen, damit du auswählen kannst, welche berücksichtigt werden.</li>
+<li><code>calendar.calendars</code> (nur bei Bedarf) – wird nicht beim Verbinden angefragt, sondern nur, wenn du in den Einstellungen „Doppelte Kalender zusammenführen“ startest und sich ein leerer doppelter Kalender „Brain Organizer“ oder „FokusFokus“ mit den übrigen Rechten nicht löschen lässt. Vorher fragt die App nach und verschiebt die Termine dieser Doppel-Kalender in den aktiven Kalender „Brain Organizer“; gleiche Termine (gleicher Titel und gleiche Zeit) werden dabei nur einmal behalten. Gelöscht werden ausschließlich diese leeren Doppel-Kalender, keine anderen Kalender.</li>
 </ul>
 <p>In Google eingetragen werden nur Titel, Datum, Uhrzeit, Dauer, Kategorie und Art eines Eintrags sowie die Vorbereitung als eigener Block (immer im Kalender „Brain Organizer“). Bemerkungen und Zeitmessungen bleiben auf dem Gerät.</p>
 <p>Die Anmeldung übernehmen die Google Play-Dienste des Geräts; Brain Organizer sieht und speichert kein Google-Passwort. Beim zweiten Konto zeigt Android die Kontoauswahl an – die App erfährt nur das Konto, das du auswählst. Auf dem Gerät gespeichert werden die E-Mail-Adressen der verbundenen Konten sowie Namen und Farben ihrer Kalender, damit du sie in der App auswählen und ein- oder ausblenden kannst.</p>
