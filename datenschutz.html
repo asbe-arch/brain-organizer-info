@@ -9,10 +9,10 @@
 <body>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p class="sub">Brain Organizer (Android-App) · Stand: 17. Dezember 2026</p>
+<p class="sub">Brain Organizer (Android-App) · Stand: 18. Dezember 2026</p>
 
 <h2>1. Grundsatz</h2>
-<p>Brain Organizer ist eine private, nicht kommerzielle App. Sie hat keinen eigenen Server und kein Benutzerkonto. Alle Eingaben (Name, Geburtsdatum, Aufgaben, Bemerkungen, Kategorien, Zeitmessungen, Brain-Dump mit Notizen und Routinen) werden verschlüsselt auf dem Smartphone gespeichert. Es werden keine Daten an den Entwickler oder an Dritte übermittelt, keine Werbung angezeigt und keine Analyse- oder Tracking-Dienste verwendet.</p>
+<p>Brain Organizer ist eine private, nicht kommerzielle App. Sie hat keinen eigenen Server und kein Benutzerkonto. Alle Eingaben (Name, Geburtsdatum, Aufgaben, Orte, Bemerkungen, Kategorien, Zeitmessungen, Brain-Dump mit Notizen und Routinen) werden verschlüsselt auf dem Smartphone gespeichert. Es werden keine Daten an den Entwickler oder an Dritte übermittelt, keine Werbung angezeigt und keine Analyse- oder Tracking-Dienste verwendet.</p>
 
 <h2>2. Zugriff auf den Google Kalender (optional)</h2>
 <p>Nur wenn du die Verbindung in den Einstellungen aktivierst, greift die App direkt vom Smartphone auf die Google Calendar API zu. Optional lässt sich ein zweites Google-Konto verbinden; dafür gelten dieselben Berechtigungen. Angefragt werden:</p>
@@ -23,7 +23,8 @@
 <li><code>calendar.calendars</code> (nur bei Bedarf) – wird nicht beim Verbinden angefragt, sondern nur, wenn du in den Einstellungen „Doppelte Kalender zusammenführen“ startest und sich ein leerer doppelter Kalender „Brain Organizer“ oder „FokusFokus“ mit den übrigen Rechten nicht löschen lässt. Vorher fragt die App nach und verschiebt die Termine dieser Doppel-Kalender in den aktiven Kalender „Brain Organizer“; gleiche Termine (gleicher Titel und gleiche Zeit) werden dabei nur einmal behalten. Gelöscht werden ausschließlich diese leeren Doppel-Kalender, keine anderen Kalender.</li>
 <li><code>calendar.acls</code> (nur bei Bedarf) – wird nicht beim Verbinden angefragt, sondern erst, wenn du unter „Kalender anlegen und teilen“ einen deiner Kalender öffnest, um ihn zu teilen. Die App liest dann, mit wem dieser Kalender geteilt ist, und ändert Freigaben nur, wenn du es auslöst: eine Person über die von dir eingegebene E-Mail-Adresse einladen, ihre Stufe ändern (z. B. nur frei/belegt, alle Details sehen, Termine ändern) oder die Freigabe beenden. Die Einladungs-E-Mail verschickt Google.</li>
 </ul>
-<p>In Google eingetragen werden nur Titel, Datum, Uhrzeit, Dauer, Kategorie und Art eines Eintrags sowie die Vorbereitung als eigener Block (immer im Kalender „Brain Organizer“). Bemerkungen und Zeitmessungen bleiben auf dem Gerät.</p>
+<p>In Google eingetragen werden nur Titel, Datum, Uhrzeit, Dauer, Kategorie und Art eines Eintrags, ein von dir eingetragener Ort (im Ortsfeld des Termins) sowie die Vorbereitung als eigener Block (immer im Kalender „Brain Organizer“, ohne Ort). Bemerkungen und Zeitmessungen bleiben auf dem Gerät.</p>
+<p>Tippst du in der App auf einen Ort, öffnet sich Google Maps (App oder Browser) mit dieser Adresse. Die Adresse geht dabei erst durch dein Antippen an Google; dafür gelten die Datenschutzbestimmungen von Google.</p>
 <p>Die Anmeldung übernehmen die Google Play-Dienste des Geräts; Brain Organizer sieht und speichert kein Google-Passwort. Beim zweiten Konto zeigt Android die Kontoauswahl an – die App erfährt nur das Konto, das du auswählst. Auf dem Gerät gespeichert werden die E-Mail-Adressen der verbundenen Konten sowie Namen und Farben ihrer Kalender, damit du sie in der App auswählen und ein- oder ausblenden kannst.</p>
 <p>Gelesene Termine werden nur für den aktuellen Planungszeitraum (eine Woche zurück bis Ende des Folgemonats) auf dem Gerät zwischengespeichert und beim Abgleich aktualisiert. Sie werden nicht weitergegeben, nicht für Werbung genutzt und nicht zum Trainieren von KI-Modellen verwendet. Die Nutzung von Daten aus Google-APIs entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
 
@@ -35,7 +36,7 @@
 <p>Beim Delegieren speichert Brain Organizer den eingegebenen Namen nur auf dem Gerät. Eine Nachricht – beim Delegieren oder beim Teilen eines Brain-Dump-Eintrags – wird ausschließlich dann verschickt, wenn du sie selbst über eine App deiner Wahl (z. B. WhatsApp, SMS, E-Mail) teilst.</p>
 
 <h2>5. Gesundheitsbezogene Einträge</h2>
-<p>Aufgaben der Kategorie „Gesundheit“ erscheinen im Google Kalender nur neutral als „Termin“ (die Vorbereitung als „Vorbereitung“), ohne Titel und Details – auch dann, wenn du sie in einen anderen Kalender einträgst.</p>
+<p>Aufgaben der Kategorie „Gesundheit“ erscheinen im Google Kalender nur neutral als „Termin“ (die Vorbereitung als „Vorbereitung“), ohne Titel, Ort und Details – auch dann, wenn du sie in einen anderen Kalender einträgst.</p>
 
 <h2>6. Datensicherung</h2>
 <p>Sicherungen erstellst du von Hand oder lässt sie automatisch anlegen (z. B. wöchentlich). Jede Sicherungsdatei wird mit einem von dir gewählten Passwort verschlüsselt (AES-256) und nur dort gespeichert, wo du es bestimmst – bei der automatischen Sicherung in einem von dir gewählten Ordner, in dem die letzten fünf Sicherungen bleiben. Das Passwort für die automatische Sicherung liegt verschlüsselt im geschützten Schlüsselspeicher des Geräts (Android Keystore). Vor einer Wiederherstellung legt die App zusätzlich eine Sicherung des bisherigen Stands im eigenen App-Speicher an. Sicherungen enthalten auch die Einstellungen zur Google-Verbindung (z. B. E-Mail-Adressen und ausgewählte Kalender), aber keine Zugangsdaten. Die automatische Android-Cloud-Sicherung und die Übertragung auf ein neues Gerät sind für Brain Organizer abgeschaltet.</p>
